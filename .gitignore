@@ -1,0 +1,14 @@
+# Whitelist: only bots + harness are public
+/*
+!/.gitignore
+!/README.md
+!/pokerbots-starter/
+/pokerbots-starter/*
+!/pokerbots-starter/ctt_bot*.py
+!/pokerbots-starter/my_bot.py
+!/pokerbots-starter/local_match.py
+!/pokerbots-starter/bench.py
+!/pokerbots-starter/modal_bench.py
+!/pokerbots-starter/pokerbots/
+__pycache__/
+.DS_Store
