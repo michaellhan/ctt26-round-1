@@ -1,4 +1,4 @@
-# CTT26 pokerbots
+# CTT26 Round 1
 
 My bots for the CTT26 six-handed poker bot competition, shared so teams can compare bots.
 
